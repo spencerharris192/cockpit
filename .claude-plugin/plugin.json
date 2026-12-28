@@ -1,0 +1,11 @@
+{
+  "name": "cockpit",
+  "version": "1.0.0",
+  "description": "An instrument panel beside the chat: what Claude is doing, how much of your limits is left, what needs you, and what a permission request would really do.",
+  "author": { "name": "spencerharris192", "url": "https://github.com/spencerharris192" },
+  "homepage": "https://github.com/spencerharris192/cockpit",
+  "repository": "https://github.com/spencerharris192/cockpit",
+  "license": "MIT",
+  "keywords": ["panel", "usage", "limits", "status", "permissions", "context"],
+  "types": "./types/index.d.ts"
+}

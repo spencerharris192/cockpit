@@ -1,0 +1,13 @@
+{
+  "name": "spencerharris192-cockpit",
+  "description": "Cockpit, an instrument panel beside your Claude Code chat.",
+  "owner": { "name": "spencerharris192" },
+  "plugins": [
+    {
+      "name": "cockpit",
+      "source": "./",
+      "description": "An instrument panel beside the chat, in plain words.",
+      "engines": { "claude-code": ">=2.1.358" }
+    }
+  ]
+}
